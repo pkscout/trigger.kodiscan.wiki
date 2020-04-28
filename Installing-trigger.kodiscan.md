@@ -22,4 +22,4 @@ pip install opencv-python
 If you are using NextPVR in Docker, you might consider installing [my Docker image](https://hub.docker.com/r/pkscout1/nextpvr-python3) for NextPVR that adds Python3 and the needed Python 3 modules.
 
 ## trigger.kodiscan Software
-Download the most current zip folder from the [Releases page](https://github.com/pkscout/trigger.kodiscan/releases)
+Download the most current zip folder from the [Releases page](https://github.com/pkscout/trigger.kodiscan/releases). You may unzip it where ever you like.
