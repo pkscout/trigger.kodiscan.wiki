@@ -1,1 +1,1 @@
-Detailed setup instructions coming.
+trigger.kodiscan is a Python script that integrates DVR recordings with Kodi's built in Library.  It currently only supports NextPVR, but the modular architecture means adding support for other DVRs shouldn't be too difficult. If you're interested in using this with something other than NextPVR, let me know.
