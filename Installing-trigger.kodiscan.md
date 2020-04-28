@@ -6,10 +6,6 @@ There are a few other modules that are required for the script to work properly.
 ```
 pip3 install requests
 pip3 install xmltodict
-```
-
-To use a faster scan complete check, you need to add the websocket-client module to your python install.
-```
 pip3 install websocket-client
 ```
 
