@@ -1,9 +1,13 @@
 Start by creating a file called `settings.py` in the trigger.kodiscan `data` folder (if the folder doesn't exist, you should create it).  All settings are in `setting_name = value` (for numbers) or `setting_name = 'value'` (for strings) format unless otherwise noted.
 
+## Basic Settings
 If you are running Kodi, the DVR, and the script all on the same machine, there are only a couple of things you should need to configure for the script to work correctly.
 
 **kodi_source_root** (default `''`)  
-This is the filesystem path Kodi knows as the root shared path to your TV shows and Movies sources. The source can be a local reference or a network reference Kodi understands (like `smb://` or `nfs://`).  For local references, the path needs to be noted in POSIX format (i.e. `/this/is/the/path`) and start at the root directory for the file system.  For Windows include the drive letter as the first directory (i.e. `/C:/this/is/the/path`). Here are some examples.
+This is the filesystem path Kodi knows as the root shared path to your TV shows and Movies sources. The source can be a local reference or a network reference Kodi understands (like `smb://` or `nfs://`).  
+**Note:** For local references, the path needs to be noted in POSIX format (i.e. `/this/is/the/path`) and start at the root directory for the file system.  For Windows include the drive letter as the first directory (i.e. `/C:/this/is/the/path`).
+
+Here are some examples of how to figure out what to put in this setting.
 
 TV Show source defined as: `/E:/NextPVR/TVShows/`  
 Movie source defined as: `/E:/NextPVR/Movies/`  
@@ -14,4 +18,17 @@ Movie source defined as: `nfs://172.16.1.5/dvr_media/NextPVR/Movies/`
 `kodi_source_root = 'nfs://172.16.1.5/dvr_media/NextPVR/'`
 
 **db_loc** (default `/C:/Users/Public/NPVR/npvr.db3`)  
-The script needs to lookup some information from the DVR, so you need to tell the script where the database is. If you're running NextPVR on Windows, the default setting should work fine.  For any other DVR and any other platform, you need to include the path here. The path needs to be noted in POSIX format (i.e. `/this/is/the/path`) and start at the root directory for the file system.  For Windows include the drive letter as the first directory (i.e. `/C:/this/is/the/path`).
+The script needs to lookup some information from the DVR, so you need to tell the script where the database is. If you're running NextPVR on Windows, the default setting should work fine.  For any other DVR and any other platform, you need to include the path here.  
+**Note:** The path needs to be noted in POSIX format (i.e. `/this/is/the/path`) and start at the root directory for the file system.  For Windows include the drive letter as the first directory (i.e. `/C:/this/is/the/path`).
+
+## Advanced Settings
+Depending on your setup, there are other settings you might need to add to your settings file.
+
+**gen_thumbs** (default `True`)  
+Turns the automatic thumbnail generation on and off.  
+**Note:** This is a boolean value, so it needs to be either `True` or `False`. No quotes, and capitalization matters.
+
+**use_websockets** (default `True`)
+Using websockets gives you a faster library scan. This settings turns that on or off.  
+**Note:** This is a boolean value, so it needs to be either `True` or `False`. No quotes, and capitalization matters.
+
