@@ -4,18 +4,18 @@ trigger.kodiscan uses Python3. Most Linux installs at this point should have Pyt
 ### Other Modules
 There are a few other modules that are required for the script to work properly.
 ```
-pip install requests
-pip install xmltodict
+pip3 install requests
+pip3 install xmltodict
 ```
 
 To use a faster scan complete check, you need to add the websocket-client module to your python install.
 ```
-pip install websocket-client
+pip3 install websocket-client
 ```
 
 To use the automatic thumbnail generation, you need to add the opencv-python module to your python install.  After install the script will generate thumbs automatically unless you turn it off in the settings.
 ```
-pip install opencv-python
+pip3 install opencv-python
 ```
 
 ### Special Note for Docker Users
