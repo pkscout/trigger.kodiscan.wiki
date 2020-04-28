@@ -27,14 +27,6 @@ The name of the directory where all your TV shows live.
 ## Advanced Settings
 Depending on your setup, there are other settings you might need to add to your settings file.
 
-**gen_thumbs** (default `True`)  
-Turns the automatic thumbnail generation on and off.  
-**Note:** This is a boolean value, so it needs to be either `True` or `False`. No quotes, and capitalization matters.
-
-**use_websockets** (default `True`)  
-Using websockets gives you a faster library scan. This settings turns that on or off.  
-**Note:** This is a boolean value, so it needs to be either `True` or `False`. No quotes, and capitalization matters.
-
 **narrow_time** (default `True`)  
 When generating thumbnails, by default the script only looks at a small part of the video file near the beginning to generate thumbnails (so they aren't too spoilery). If you turn this off the script will pick a random frame from the entire length of the video.  
 **Note:** This is a boolean value, so it needs to be either `True` or `False`. No quotes, and capitalization matters.
@@ -62,3 +54,11 @@ Sometimes Kodi doesn't load the thumbnail if the scan happens too soon after it 
 **double_tap** (default `False`)  
 Sometimes Kodi **really** doesn't want to load thumbnails the first time a show is scanned. Setting this option to `True` will tell the script to do a library update twice. That seems to take care of the problem.  
 **Note:** This is a boolean value, so it needs to be either `True` or `False`. No quotes, and capitalization matters.
+
+**abort_time** (default `30`)  
+The amount of time (in seconds) the script will wait for another instance of itself to finish before giving up.
+
+**gen_thumbs** (default `True`)  
+Turns the automatic thumbnail generation on and off.  
+**Note:** This is a boolean value, so it needs to be either `True` or `False`. No quotes, and capitalization matters.
+
