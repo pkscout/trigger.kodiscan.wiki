@@ -3,8 +3,12 @@ Start by creating a file called `settings.py` in the trigger.kodiscan `data` fol
 If you are running Kodi, the DVR, and the script all on the same machine, there are only a couple of things you should need to configure for the script to work correctly.
 
 **kodi_source_root** (default `''`)  
-This is the filesystem path Kodi knows as the root shared path to your TV shows and Movies sources. The source can be a local reference or a network reference Kodi understands (like `smb://` or `nfs://`).  For local references, the path needs to be noted in POSIX format (i.e. `/this/is/the/path`) and start at the root directory for the file system.  For Windows include the drive letter as the first directory (i.e. `/C:/this/is/the/path`). Here are a few examples.
+This is the filesystem path Kodi knows as the root shared path to your TV shows and Movies sources. The source can be a local reference or a network reference Kodi understands (like `smb://` or `nfs://`).  For local references, the path needs to be noted in POSIX format (i.e. `/this/is/the/path`) and start at the root directory for the file system.  For Windows include the drive letter as the first directory (i.e. `/C:/this/is/the/path`). Here are some examples.
 
 TV Show source defined as: `/E:/NextPVR/TVShows/`  
-Movie source defined as: `/E:/NextPVR/Movies/` 
+Movie source defined as: `/E:/NextPVR/Movies/`  
 `kodi_source_root = '/E:/NextPVR/'`
+
+TV Show source defined as: `nfs://172.16.1.5/dvr_media/NextPVR/TVShows/`  
+Movie source defined as: `nfs://172.16.1.5/dvr_media/NextPVR/Movies/`  
+`kodi_source_root = 'nfs://172.16.1.5/dvr_media/NextPVR/'`
