@@ -72,3 +72,20 @@ remotekodilist = [
 Turns the automatic thumbnail generation on and off.  
 **Note:** This is a boolean value, so it needs to be either `True` or `False`. No quotes, and capitalization matters.
 
+**video_exts** (default `{'.ts', '.mp4', '.wmv', '.m4v', '.mkv', '.mpg'}`)  
+A list of file extensions the script treats as video files.  
+**Note:** If you add this to the settings, you need to include the full default list in addition to the ones you add.
+
+**thumb_exts** (default `{'.png', '.jpg'}`)  
+A list of file extensions the script treats as thumbnail images.  
+**Note:** If you add this to the settings, you need to include the full default list in addition to the ones you add.
+
+**protected_files** (default `{'tvshow.nfo', 'poster.jpg', 'poster.png', 'banner.jpg', 'banner.png', 'fanart.jpg', 'fanart.png', 'folder.jpg', 'folder.png'}`)  
+A list of files the script knows not to delete during it's clean up routine.  
+**Note:** If you add this to the settings, you need to include the full default list in addition to the ones you add.
+
+**log_backups** (default `7`)  
+The number of days of logs to hold onto until the script starts deleting them.
+
+**debug** (default `False`)  
+When enabled, the script will log **a ton** of information to the log. Useful if troubleshooting.
