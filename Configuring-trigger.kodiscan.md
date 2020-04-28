@@ -12,3 +12,6 @@ Movie source defined as: `/E:/NextPVR/Movies/`
 TV Show source defined as: `nfs://172.16.1.5/dvr_media/NextPVR/TVShows/`  
 Movie source defined as: `nfs://172.16.1.5/dvr_media/NextPVR/Movies/`  
 `kodi_source_root = 'nfs://172.16.1.5/dvr_media/NextPVR/'`
+
+**db_loc** (default `/C:/Users/Public/NPVR/npvr.db3`)  
+The script needs to lookup some information from the DVR, so you need to tell the script where the database is. If you're running NextPVR on Windows, the default setting should work fine.  For any other DVR and any other platform, you need to include the path here. The path needs to be noted in POSIX format (i.e. `/this/is/the/path`) and start at the root directory for the file system.  For Windows include the drive letter as the first directory (i.e. `/C:/this/is/the/path`).
