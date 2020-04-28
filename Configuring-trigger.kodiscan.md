@@ -21,6 +21,9 @@ Movie source defined as: `nfs://172.16.1.5/dvr_media/NextPVR/Movies/`
 The script needs to lookup some information from the DVR, so you need to tell the script where the database is. If you're running NextPVR on Windows, the default setting should work fine.  For any other DVR and any other platform, you need to include the path here.  
 **Note:** The path needs to be noted in POSIX format (i.e. `/this/is/the/path`) and start at the root directory for the file system.  For Windows include the drive letter as the first directory (i.e. `/C:/this/is/the/path`).
 
+**tv_dir** (default `TVShows`)  
+The name of the directory where all your TV shows live.
+
 ## Advanced Settings
 Depending on your setup, there are other settings you might need to add to your settings file.
 
@@ -49,3 +52,13 @@ You can define custom narrowing windows for some (or all) of your shows separate
 custom_narrow = { 'S.W.A.T':(9,12),
                   'Shadowhunters':(8,10) }
 ```
+
+**begin_pad_time** and **end_pad_time** (default `0`)  
+If you pad your recordings you can add begin and end pad times so that the automatic thumb generation doesn't accidentally generate a thumb from a part of the video that isn't actually part of the show.
+
+**scan_delay** (default `0`)  
+Sometimes Kodi doesn't load the thumbnail if the scan happens too soon after it was created, so if you need to you can delay the scan by this number of seconds to help with this.
+
+**double_tap** (default `False`)  
+Sometimes Kodi **really** doesn't want to load thumbnails the first time a show is scanned. Setting this option to `True` will tell the script to do a library update twice. That seems to take care of the problem.  
+**Note:** This is a boolean value, so it needs to be either `True` or `False`. No quotes, and capitalization matters.
