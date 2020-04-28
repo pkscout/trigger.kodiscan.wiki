@@ -58,6 +58,16 @@ Sometimes Kodi **really** doesn't want to load thumbnails the first time a show 
 **abort_time** (default `30`)  
 The amount of time (in seconds) the script will wait for another instance of itself to finish before giving up.
 
+**remotekodilist** (default=`[]`)  
+If you have more than one Kodi installation around the house, you can have the script update them all.  Even if you are using a shared Kodi database, the update will force update the home screen widgets.  
+**Note:** This is a Python list. Actually, it's a list of dicts, so it's even more complicated than that. Please see example below.
+```
+remotekodilist = [
+                  {'kodiuri':'172.16.1.3'},
+                  {'kodiuri':'172.16.1.10'}
+                 ]
+```
+
 **gen_thumbs** (default `True`)  
 Turns the automatic thumbnail generation on and off.  
 **Note:** This is a boolean value, so it needs to be either `True` or `False`. No quotes, and capitalization matters.
