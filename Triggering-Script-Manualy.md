@@ -1,4 +1,4 @@
-You can techincally run the script manually, but you need the unique identifier (OID) for the recording from your DVR.  You can either search your DVR's database directly or turn on debug logging in to script (so that the OID is logged).
+You can techincally run the script manually, but you need the unique identifier (OID) for the recording from your DVR.  You can either search your DVR's database directly or turn on debug logging in the script settings (so that the OID is logged).
 
 ##  Windows
 ```
