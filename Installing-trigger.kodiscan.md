@@ -14,7 +14,7 @@ To use the automatic thumbnail generation, you need to add the opencv-python mod
 pip3 install opencv-python
 ```
 
-### Special Note for Docker Users
+### Special Note for NextPVR Docker Users
 If you are using NextPVR in Docker, you might consider installing [my Docker image](https://hub.docker.com/r/pkscout1/nextpvr-python3) for NextPVR that adds Python3 and the needed Python 3 modules.
 
 ## trigger.kodiscan Software
