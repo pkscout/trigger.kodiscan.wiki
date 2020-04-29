@@ -1,7 +1,7 @@
 ## Why Use Local episode.nfo Files
 Two reasons.
 1. Sometimes you will have a show that has no season or episode information available from your DVR. In cases like that the script will create a Season 0 episode (i.e. S01E01) so that it can scan the episode into Kodi. If there is already a S01E01 episode in a show's directory, the script will find the next available episode number and use it.
-1. Sometimes (really, often) the websites for TV Shows aren't updated until after a show has aired and somebody puts descriptions in. Or their down for days at a time. Without the episode.nfo file, Kodi won't be able to import a show that isn't in one of the external databases. Using the episode.nfo file guarentees that the script can get the show into Kodi.
+1. Sometimes (really, often) the websites for TV Shows aren't updated until after a show has aired and somebody puts descriptions in. Or the websites are down for days at a time and don't respond to requests from Kodi to get a show's information. Without the episode.nfo file, Kodi won't be able to import a show that isn't in one of the external databases. Using the episode.nfo file guarentees that the script can get the show into Kodi.
 
 ## Setting Up episode.nfo Files
 The first time you run the script, it will create a folder called `fixes` where you can create template episode.nfo files to create episode.nfo files at run for each show that is recorded.  There will be one folder in fixes already called `default` that will be used if you don't create one specific to a show. You can edit that if you want, as it will never be overwritten (only recreated if you delete it). For any other show you can add a folder with the TV show name and then a file called `episode.nfo` in the show's folder.
