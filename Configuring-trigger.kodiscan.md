@@ -3,29 +3,27 @@ Start by creating a file called `settings.py` in the trigger.kodiscan `data` fol
 ## Basic Settings
 If you are running Kodi, the DVR, and the script all on the same machine, there are only a couple of things you should need to configure for the script to work correctly.
 
-**kodi_source_root** (default `''`)  
-This is the filesystem path Kodi knows as the root shared path to your TV shows and Movies sources. The source can be a local reference or a network reference Kodi understands (like `smb://` or `nfs://`).  
-**Note:** For local references, the path needs to be noted in POSIX format (i.e. `/this/is/the/path`) and start at the root directory for the file system.  For Windows include the drive letter as the first directory (i.e. `/C:/this/is/the/path`).
-
-Here are some examples of how to figure out what to put in this setting.
-
-TV Show source defined as: `/E:/NextPVR/TVShows/`  
-Movie source defined as: `/E:/NextPVR/Movies/`  
-`kodi_source_root = '/E:/NextPVR/'`
-
-TV Show source defined as: `nfs://172.16.1.5/dvr_media/NextPVR/TVShows/`  
-Movie source defined as: `nfs://172.16.1.5/dvr_media/NextPVR/Movies/`  
-`kodi_source_root = 'nfs://172.16.1.5/dvr_media/NextPVR/'`
+**tv_dir** (default `TVShows`)  
+The name of the directory where all your TV shows live.
 
 **db_loc** (default `/C:/Users/Public/NPVR/npvr.db3`)  
 The script needs to lookup some information from the DVR, so you need to tell the script where the database is. If you're running NextPVR on Windows, the default setting should work fine.  For any other DVR and any other platform, you need to include the path here.  
 **Note:** The path needs to be noted in POSIX format (i.e. `/this/is/the/path`) and start at the root directory for the file system.  For Windows include the drive letter as the first directory (i.e. `/C:/this/is/the/path`).
 
-**tv_dir** (default `TVShows`)  
-The name of the directory where all your TV shows live.
-
 ## Advanced Settings
 Depending on your setup, there are other settings you might need to add to your settings file.
+
+**kodi_source_root** (default `''`)  
+If you are using a shared Kodi database and storing your recordings on a NAS, you need to tell the script what your Kodi instances expect for a source URL (like `smb://` or `nfs://`).  Here are some examples of how to figure out what to put in this setting.
+**Note:** If you are using path substitutions on multiple Kodi instances, you can *try* using a local file path in this setting, but all Kodi instances must have the same local source path they are using for the substitution comparison.
+
+TV Show source defined as: `nfs://172.16.1.5/dvr_media/NextPVR/TVShows/`  
+Movie source defined as: `nfs://172.16.1.5/dvr_media/NextPVR/Movies/`  
+`kodi_source_root = 'nfs://172.16.1.5/dvr_media/NextPVR/'`
+
+TV Show source defined as: `smb://172.16.1.5/dvr_media/NextPVR/TVShows/`  
+Movie source defined as: `smb://172.16.1.5/dvr_media/NextPVR/Movies/`  
+`kodi_source_root = 'smb://172.16.1.5/dvr_media/NextPVR/'`
 
 **narrow_time** (default `True`)  
 When generating thumbnails, by default the script only looks at a small part of the video file near the beginning to generate thumbnails (so they aren't too spoilery). If you turn this off the script will pick a random frame from the entire length of the video.  
