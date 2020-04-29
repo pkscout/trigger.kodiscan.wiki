@@ -1,4 +1,4 @@
-## Why Using Local episode.nfo Files
+## Why Use Local episode.nfo Files
 Two reasons.
 1. Sometimes you will have a show that has no season or episode information available from your DVR. In cases like that the script will create a Season 0 episode (i.e. S01E01) so that it can scan the episode into Kodi. If there is already a S01E01 episode in a show's directory, the script will find the next available episode number and use it.
 1. Sometimes (really, often) the websites for TV Shows aren't updated until after a show has aired and somebody puts descriptions in. Or their down for days at a time. Without the episode.nfo file, Kodi won't be able to import a show that isn't in one of the external databases. Using the episode.nfo file guarentees that the script can get the show into Kodi.
