@@ -10,4 +10,4 @@ The path to the Python executable needs to match your Python installation, and t
 ```
 python3 /config/scripts/trigger.kodiscan/execute.py 12345
 ```
-The path to the script needs to match the path on your system to the script.  This example is from a Docker instance where  is script is placed in the NextPVR scripts directory.
+The path to the script needs to match the path on your system to the script.
