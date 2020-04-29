@@ -10,4 +10,5 @@
 [Configuring trigger.kodiscan](Configuring-trigger.kodiscan)
 
 # Using
-Coming Soon
+[Using episode.nfo Templates](Using-episode.nfo-Templates)  
+[Triggering Script from NextPVR](Triggering-Script-from-NextPVR)
