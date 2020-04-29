@@ -37,7 +37,7 @@ The end time (in minutes of the window for generating a thumbnail.
 
 **custom_narrow** (default `{}`)  
 You can define custom narrowing windows for some (or all) of your shows separately. Helpful for having a different narrowing window for 30 minute and 60 minute shows.  
-**Note:** This is a Python dict. Please see example below. Also, the show name must match the **FOLDER** name created by the DVR, so if the show name has any illegal characters, the DVR would have created a folder with a slightly different name. For example, on Windows `S.W.A.T.` isn't a legal folder name (can't have periods at the end), so the folder is `S.W.A.T`. You need to use the folder name in this dict for things to work right.
+**Note:** This is a Python dict. Please see example below. Also, the show name must match the **FOLDER** name created by the DVR, so if the show name has any illegal characters, the DVR would have created a folder with a slightly different name. For example, on Windows `S.W.A.T.` isn't a legal folder name, so the folder is `S.W.A.T` (note the lack of period at the end). You need to use the folder name in this dict for things to work right.
 ```
 custom_narrow = { 'S.W.A.T':(9,12),
                   'Shadowhunters':(8,10) }
