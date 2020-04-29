@@ -14,8 +14,8 @@ The script needs to lookup some information from the DVR, so you need to tell th
 Depending on your setup, there are other settings you might need to add to your settings file.
 
 **kodi_source_root** (default `''`)  
-If you are using a shared Kodi database and storing your recordings on a NAS, you need to tell the script what your Kodi instances expect for a source URL (like `smb://` or `nfs://`).  Here are some examples of how to figure out what to put in this setting.
-**Note:** If you are using path substitutions on multiple Kodi instances, you can *try* using a local file path in this setting, but all Kodi instances must have the same local source path they are using for the substitution comparison.
+If you are using a shared Kodi database and storing your recordings on a NAS, you need to tell the script what your Kodi instances expect for a source URL (like `smb://` or `nfs://`).  Here are some examples of how to figure out what to put in this setting.  
+**Note:** If you are using path substitutions on multiple Kodi instances, you can *try* using a local file path in this setting, but all Kodi instances must have the same local source path they are using for the substitution comparison. And honestly, it probably won't work if you have Windows clients using path substitution (Windows file system path delimiters aren't the same as what are used for URLs).
 
 TV Show source defined as: `nfs://172.16.1.5/dvr_media/NextPVR/TVShows/`  
 Movie source defined as: `nfs://172.16.1.5/dvr_media/NextPVR/Movies/`  
