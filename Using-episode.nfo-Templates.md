@@ -9,19 +9,19 @@ The first time you run the script, it will create a folder called `fixes` where 
 ## Creating/Editing epsiode.nfo Files
 An episode.nfo file can have any XML value that is [available in Kodi](https://kodi.wiki/view/NFO_files/TV_shows#nfo_Tags_2).  To include information from your DVR, you can add certain values to the epsiode.nfo template file.
 
-**[TITLE]**
+**[TITLE]**  
 The title of the episode. If no title is given, the script will use the current date as an episode title in the format `yyyy-mm-dd.`
 
-**[SEASON]**
+**[SEASON]**  
 The season number of the episode. If no season is given, the script will use Season 0. If there is no season number, the episode number is ignored.
 
-**[EPISODE]**
+**[EPISODE]**  
 The episode number of the episode. If no episode is given then the script ignores the season number and uses Season 0 with an appropriate episode number based on the files in the show's directory.
 
-**[DESC]**
+**[DESC]**  
 The plot of the episode.
 
-**[AIRDATE]**
+**[AIRDATE]**  
 The date the recording file was created. If that fails, then this will be the date on which the script was run.
 
 For reference, this is what the default episode.nfo file looks like this:
