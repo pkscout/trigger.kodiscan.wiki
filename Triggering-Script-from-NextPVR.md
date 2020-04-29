@@ -7,7 +7,7 @@ You need to go to the NextPVR scripts directory, edit (or create) `PostProcessin
 ```
 The path to the Python executable needs to match your Python installation, and the path to the script needs to match the path on your system to the script.
 
-## For NextPVR5 (All Non-Windows Platforms)
+## For NextPVR5 on All Non-Windows Platforms
 You need to go to the NextPVR scripts directory, edit (or create) `PostProcessing.sh`, and add:
 ```
 python3 /config/scripts/trigger.kodiscan/execute.py $3
