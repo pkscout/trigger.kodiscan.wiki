@@ -13,10 +13,10 @@ An episode.nfo file can have any XML value that is [available in Kodi](https://k
 The title of the episode. If no title is given, the script will use the current date as an episode title in the format `yyyy-mm-dd.`
 
 **[SEASON]**  
-The season number of the episode. If no season is given, the script will use Season 0. If there is no season number, the episode number is ignored.
+The season number of the episode. If no season is given, the script will use Season 0. 
 
 **[EPISODE]**  
-The episode number of the episode. If no episode is given then the script ignores the season number and uses Season 0 with an appropriate episode number based on the files in the show's directory.
+The episode number of the episode. If Season 0 is in use or if no episode is given then the script uses Season 0 with an appropriate episode number based on the files in the show's directory.
 
 **[DESC]**  
 The plot of the episode.
