@@ -4,7 +4,7 @@ Two reasons.
 1. Sometimes (really, often) the websites for TV Shows aren't updated until after a show has aired and somebody puts descriptions in. Or the websites are down for days at a time. Without the episode.nfo file, Kodi won't be able to import a show that isn't in one of the external databases (or while the websites are down). Using the episode.nfo file guarantees that the script can get the show into Kodi right after it's recorded.
 
 ## Setting Up episode.nfo Files
-The first time you run the script, it will create a folder called `fixes` where you can create template episode.nfo files to create episode.nfo files at run for each show that is recorded.  There will be one folder in fixes already called `default` that will be used if you don't create one specific to a show. You can edit that if you want, as it will never be overwritten (only recreated if you delete it). For any other show you can add a folder with the TV show name and then a file called `episode.nfo` in the show's folder.
+The first time you run the script, it will create a folder called `fixes` where you can create template episode.nfo files for each show that is recorded.  There will be one folder in fixes already called `default` that will be used if you don't create one specific to a show. You can edit that if you want, as it will never be overwritten (only recreated if you delete it). For any other show you can add a folder with the TV show name and then a file called `episode.nfo` in the show's folder.
 
 ## Creating/Editing epsiode.nfo Files
 An episode.nfo file can have any XML value that is [available in Kodi](https://kodi.wiki/view/NFO_files/TV_shows#nfo_Tags_2).  To include information from your DVR, you can add certain values to the epsiode.nfo template file.
