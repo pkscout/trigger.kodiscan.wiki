@@ -12,4 +12,4 @@ You need to go to the NextPVR scripts directory, edit (or create) `PostProcessin
 ```
 python3 /config/scripts/trigger.kodiscan/execute.py "$3"
 ```
-The path to the script needs to match the path on your system to the script.  This example is from a Docker instance where  is script is placed in the NextPVR scripts directory. If you're directory path has spaces in any of the folder name, the recommendation is to surround the script path with double quotes.
+The path to the script needs to match the path on your system to the script.  This example is from a Docker instance where  is script is placed in the NextPVR scripts directory. If your directory path has spaces in any of the folder name, the recommendation is to surround the script path with double quotes.
