@@ -5,7 +5,6 @@ trigger.kodiscan uses Python3. Most Linux installs at this point should have Pyt
 There are a few other modules that are required for the script to work properly.
 ```
 pip3 install requests
-pip3 install xmltodict
 pip3 install websocket-client
 ```
 
