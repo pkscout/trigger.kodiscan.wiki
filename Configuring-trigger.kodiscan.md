@@ -6,9 +6,9 @@ If you are running Kodi, the DVR, and the script all on the same machine, there 
 **tv_dir** (default `TVShows`)  
 The name of the directory where all your TV shows live.
 
-**db_loc** (default `/C:/Users/Public/NPVR/npvr.db3`)  
-The script needs to lookup some information from the DVR, so you need to tell the script where the database is. If you're running NextPVR on Windows, the default setting should work fine.  For any other DVR and any other platform, you need to include the path here.  
-**Note:** The path needs to be noted in POSIX format (i.e. `/this/is/the/path`) and start at the root directory for the file system.  For Windows include the drive letter as the first directory (i.e. `/C:/this/is/the/path`).
+On NextPVR, if you set a PIN, you also need to add it.
+
+**dvr_auth** (default `0000`)  
 
 ## Advanced Settings
 Depending on your setup, there are other settings you might need to add to your settings file.
