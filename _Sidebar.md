@@ -2,20 +2,14 @@
 [About trigger.kodiscan](.)
 
 # Installing
-[Initial Setup on Local Machine](Initial-Setup-on-Local-Machine)
+[Installing trigger.kodiscan](Installing-trigger.kodiscan)
 
-# Editing Pages
-[General Notes on Editing Pages](General-Notes-on-Editing-Pages)  
-[Editing Static Pages](Editing-Static-Pages)  
-[Editing the Download Distributions](Editing-the-Download-Distributions)  
-[Editing the Store](Editing-the-Store)  
-[Editing the Featured Add-Ons](Editing-the-Featured-Add-Ons)
+# Configuring
+[Configuring Kodi](Configuring-Kodi)  
+[Configuring Your DVR](Configuring-Your-DVR)  
+[Configuring trigger.kodiscan](Configuring-trigger.kodiscan)
 
-# Dynamic Content
-coming soon
-
-# Site Template
-coming soon
-
-# Custom JSX Modules
-coming soon
+# Using
+[Using episode.nfo Templates](Using-episode.nfo-Templates)  
+[Triggering Script from NextPVR](Triggering-Script-from-NextPVR)  
+[Triggering Script Manually](Triggering-Script-Manualy)
