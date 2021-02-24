@@ -11,11 +11,11 @@
 [Editing the Store](Editing-the-Store)  
 [Editing the Featured Add-Ons](Editing-the-Featured-Add-Ons)
 
-# Information on Dynamically Generated Content
+# Dynamic Content
 coming soon
 
-# Structure of Site Template
+# Site Template
 coming soon
 
-# Miscellaneous Custom JSX Modules
+# Custom JSX Modules
 coming soon
