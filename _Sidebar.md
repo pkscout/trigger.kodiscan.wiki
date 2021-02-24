@@ -5,10 +5,10 @@
 [Initial Setup on Local Machine](Initial-Setup-on-Local-Machine)
 
 # Editing Pages
-[General Notes on Editing Pages](General-Notes-on-Editing-Pages)
-[Editing Static Pages](Editing-Static-Pages)
-[Editing the Download Distributions](Editing-the-Download-Distributions)
-[Editing the Store](Editing-the-Store)
+[General Notes on Editing Pages](General-Notes-on-Editing-Pages)  
+[Editing Static Pages](Editing-Static-Pages)  
+[Editing the Download Distributions](Editing-the-Download-Distributions)  
+[Editing the Store](Editing-the-Store)  
 [Editing the Featured Add-Ons](Editing-the-Featured-Add-Ons)
 
 # Information on Dynamically Generated Content
