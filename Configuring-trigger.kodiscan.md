@@ -70,6 +70,13 @@ remotekodilist = [
 Turns the automatic thumbnail generation on and off.  
 **Note:** This is a boolean value, so it needs to be either `True` or `False`. No quotes, and capitalization matters.
 
+**comskip_check** (default `True`)  
+Turns the option to use Comskip data to miss commercials when generating the thumbnail on and off.  
+**Note:** This is a boolean value, so it needs to be either `True` or `False`. No quotes, and capitalization matters.
+
+**comskip_padding** (default `10`)  
+If the selected frame for the thumbnail is in a commercial break, the script will forward to the end of the commercials and then forward this many sections into the next scene of the show.
+
 **video_exts** (default `{'.ts', '.mp4', '.wmv', '.m4v', '.mkv', '.mpg'}`)  
 A list of file extensions the script treats as video files.  
 **Note:** If you add this to the settings, you need to include the full default list in addition to the ones you add.
